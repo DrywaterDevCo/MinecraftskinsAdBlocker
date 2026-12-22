@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Minecraft Skins Ad Blocker",
+  "version": "1.0.4",
+  "description": "Hides advertising and common ad placeholders on minecraftskins.com.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.minecraftskins.com/*", "*://minecraftskins.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Minecraft Skins Ad Blocker"
+  }
+}

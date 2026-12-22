@@ -1,0 +1,24 @@
+/* Collapse ad slots before JavaScript runs and remove blank reserved space. */
+[data-mskb-hidden-ad="true"],
+[id^="ad-"], [id^="ad_"], [id*="-ad-"], [id*="_ad_"],
+[class^="ad-"], [class^="ad_"], [class*=" ad-"], [class*=" ad_"],
+[class="ad"], [class="ads"],
+[class*="advert"], [id*="advert"], [class*="adsbygoogle"],
+[id^="google_ads"], [id^="div-gpt-ad"], [id^="aswift"],
+[class*="vdrm-"], [class*="vdrm-section"],
+video[id^="vdrm-"], video[src^="blob:"],
+[src*="prvk.io"], [style*="prvk.io"],
+[data-ad], [data-advertisement], [data-google-query-id],
+ins.adsbygoogle, iframe[src*="doubleclick.net"],
+iframe[src*="googlesyndication.com"], iframe[src*="adnxs.com"],
+.leaderboard, .billboard, .ad-container, .ad-wrapper,
+.advertising, .advertisement, .sponsor {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
